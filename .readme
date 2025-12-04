@@ -1,0 +1,3 @@
+Install the dependencies with requirements.txt.
+
+Use "streamlit run app.py" to start the applciation. 
